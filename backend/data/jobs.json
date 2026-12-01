@@ -1,0 +1,44 @@
+
+[
+  {
+    "job_id": "JOB001",
+    "title": "Python Developer",
+    "company": "ABC Technologies",
+    "location": "Chennai",
+    "description": "Python, FastAPI and SQL development",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Git"
+    ],
+    "posted_date": "2026-11-25",
+    "source": "Sample Dataset",
+    "application_url": "https://example.com/jobs/1",
+    "is_sample": true
+  },
+  {
+    "job_id": "JOB002",
+    "title": "React Developer",
+    "company": "XYZ Technologies",
+    "location": "Bangalore",
+    "description": "React and JavaScript frontend development",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Git"
+    ],
+    "posted_date": "2026-11-26",
+    "source": "Sample Dataset",
+    "application_url": "https://example.com/jobs/2",
+    "is_sample": true
+  }
+]
